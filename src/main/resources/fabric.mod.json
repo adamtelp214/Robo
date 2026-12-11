@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "robo",
+  "version": "${version}",
+  "name": "Robo - AI Assistant",
+  "description": "A walking AI robot buddy that talks, fights, collects items and keeps you alive.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.robo.RoboMod"],
+    "client": ["com.example.robo.RoboClient"]
+  },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}
